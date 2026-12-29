@@ -1,0 +1,8 @@
+{
+  "tenantId": "00000000-0000-0000-0000-000000000000",
+  "domain": "contoso.onmicrosoft.com",
+  "adminUpn": "admin@contoso.onmicrosoft.com",
+  "sharePointAdminUrl": "https://contoso-admin.sharepoint.com",
+  "pnpClientId": "00000000-0000-0000-0000-000000000000",
+  "outputPath": "./output"
+}

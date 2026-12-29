@@ -1,0 +1,28 @@
+# Configurações locais com dados sensíveis de tenant
+config/config.local.json
+*.local.json
+.env
+.env.*
+!.env.example
+
+# Diretórios de saída, exportações e logs locais
+output/
+exports/
+logs/
+
+# Relatórios e artefatos de auditoria
+*.csv
+*.xlsx
+*.log
+
+# Certificados e chaves privadas
+*.pfx
+*.cer
+*.key
+*.p12
+
+# Arquivos temporários de sistema/editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

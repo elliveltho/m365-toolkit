@@ -1,0 +1,21 @@
+# Normalização padrão de quebras de linha
+* text=auto eol=lf
+
+# Scripts PowerShell em CRLF para compatibilidade Windows/PowerShell 7
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.psd1 text eol=crlf
+
+# Documentos e arquivos de configuração
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Binários
+*.pfx binary
+*.cer binary
+*.p12 binary
+*.xlsx binary
+*.png binary
+*.jpg binary
