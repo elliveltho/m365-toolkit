@@ -149,3 +149,13 @@ m365-toolkit/
 ## Licença
 
 Distribuído sob a licença **MIT** — veja [LICENSE](LICENSE) para mais detalhes.
+
+---
+
+## Autor e Portfólio
+
+Mantido por **Elliveltho Barbosa** — [github.com/elliveltho](https://github.com/elliveltho)
+
+- **[m365-places-qr-checkin](https://github.com/elliveltho/m365-places-qr-checkin)** — Solução SPFx + PowerShell 7 para check-in híbrido no Microsoft Places via QR Code
+- **[certifica-studio](https://github.com/elliveltho/certifica-studio)** — Engenharia de conteúdo educacional e laboratórios práticos para certificações Microsoft (MS-102, MD-102)
+- **[infraestrutura-ia](https://github.com/elliveltho/infraestrutura-ia)** — Arquitetura de referência Zero Trust para operação de IA local multi-agente
